@@ -2,7 +2,7 @@ name: Build daily RSS
 
 on:
   schedule:
-    - cron: "5 * * * *"   # co godzinę o :05 (UTC) — najprościej obejść zmiany czasu
+    - cron: "35 * * * *"   # co godzinę o :05 (UTC) — najprościej obejść zmiany czasu
   workflow_dispatch: {}    # pozwala uruchomić ręcznie z zakładki Actions
 
 permissions:
